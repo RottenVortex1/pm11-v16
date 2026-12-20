@@ -1,0 +1,5 @@
+data/** -text
+checks/*.csv -text
+*.pdf binary
+*.md text eol=lf
+*.sql text eol=lf

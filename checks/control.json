@@ -1,0 +1,40 @@
+{
+  "variant": "16",
+  "product": {
+    "expected": 5,
+    "actual": 5
+  },
+  "size": {
+    "expected": 2,
+    "actual": 2
+  },
+  "stock_item": {
+    "expected": 10,
+    "actual": 10
+  },
+  "customer": {
+    "expected": 2,
+    "actual": 2
+  },
+  "sales_order": {
+    "expected": 1,
+    "actual": 1
+  },
+  "order_line": {
+    "expected": 1,
+    "actual": 1
+  },
+  "stock_total": {
+    "expected": 19,
+    "actual": 19
+  },
+  "historical_total": {
+    "expected": 116,
+    "actual": 116.0
+  },
+  "rejected_rows": {
+    "expected": 0,
+    "actual": 0
+  },
+  "explanation": "Одна строка orders.csv образует один заказ и одну позицию. На складе 19 единиц, включая позицию с нулевым остатком. Расхождений нет. На проверочной копии до восстановления двух записей выявлено три причины отказа. После восстановления исходных значений отклонений нет."
+}

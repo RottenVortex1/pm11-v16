@@ -1,0 +1,4 @@
+source_file,source_row,issue_code,reason,disposition,old_value,new_value
+orders.csv,2,order_item,Позиция заказа не найдена однозначно,отклонено,Ласты короткие,
+orders.csv,2,quantity_price,Количество и цена должны быть положительными,отклонено,0 / 116,
+stock.csv,2,stock_link,Модель или маркировка не найдена однозначно,отклонено,Несуществующая модель,
